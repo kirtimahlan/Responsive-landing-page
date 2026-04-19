@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.logo {
+    color: white;
+}
+
+/* Nav */
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Scroll effect */
+.scrolled {
+    background: #1e293b;
+}
+
+/* Sections */
+.section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(237, 198, 198);
+    padding: 20px;
+}
+
+/* Backgrounds */
+.home {
+    background: linear-gradient(to right, #4f46e5, #9333ea);
+}
+
+.about {
+    background: #0f172a;
+}
+
+.services {
+    background: #1e293b;
+}
+
+.contact {
+    background: #334155;
+}
+
+/* Contact Box */
+.contact-box {
+    background: rgb(135, 121, 246);
+    color: black;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.contact-box button {
+    width: 100%;
+    padding: 10px;
+    background: #38bdf8;
+    border: none;
+    cursor: pointer;
+}
